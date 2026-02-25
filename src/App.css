@@ -1,0 +1,22 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+
+/* Simple styling as per TP requirements */
+.container {
+  margin-top: 2rem;
+}
+
+.card {
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  /* Slightly more effective than plain but still simple */
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* For the Sold Out style */
+.sold-out-card {
+  opacity: 0.7;
+}
